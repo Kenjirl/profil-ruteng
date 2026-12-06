@@ -120,6 +120,8 @@ figcaption { padding-top: 10px; }
   border: 1.5px solid var(--heading); border-radius: 50%; background: transparent; color: var(--heading); font-size: 1rem;
 }
 .theme-toggle:hover, .nav-toggle:hover { background: var(--heading); color: var(--paper); }
+/* Inline SVG icons (sprite at the top of <body>), sized like the icon font they replace. */
+.fa-solid, .fa-brands { height: 1em; width: auto; fill: currentColor; vertical-align: -0.125em; overflow: visible; }
 .theme-toggle .fa-sun, [data-theme="dark"] .theme-toggle .fa-moon { display: none; }
 [data-theme="dark"] .theme-toggle .fa-sun { display: inline-block; }
 .nav-toggle .fa-xmark, .nav-toggle[aria-expanded="true"] .fa-bars { display: none; }
@@ -318,8 +320,9 @@ section.hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min
   --dd: min(var(--d, 1), 1);
   flex: none; width: 320px; scroll-snap-align: center;
   transform: translateY(calc((1 - var(--dd)) * -18px)) scale(calc(1.06 - var(--dd) * 0.26));
-  opacity: calc(1 - min(var(--d, 1), 2) * 0.28);
 }
+/* Fade only the photo of side cards: fading the whole card drops the name below text contrast. */
+.churches.coverflow > li img { opacity: calc(1 - min(var(--d, 1), 2) * 0.28); }
 .churches.coverflow > li.is-active article { box-shadow: 0 24px 48px -20px rgba(35, 31, 32, .45); }
 .churches.coverflow > li:not(.is-active) article > p { visibility: hidden; }
 .coverflow-controls { display: flex; gap: 10px; justify-content: flex-end; margin-bottom: -24px; }
