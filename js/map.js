@@ -193,6 +193,7 @@ pinsEl.addEventListener('focusin', e => {
 
 // ---------- pins and card ----------
 let places = [], categories = {}, openPin = null;
+const POP = [{ opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1 }]; // grows out of its pin (css transform-origin)
 
 // The card sits next to its pin (in the figure, so it may overhang the map). It hides while its pin is panned away.
 function placeCard() {
@@ -218,9 +219,11 @@ function showCard(p, pin) {
   churchBtn.onclick = () => document.dispatchEvent(new CustomEvent('open-church', { detail: p.id }));
   placeCard();
   card.hidden = false;
+  if (!calm()) card.animate(POP, { duration: 240, easing: 'cubic-bezier(.2, .8, .2, 1)' });
 }
 function hideCard() {
-  card.hidden = true;
+  if (calm()) card.hidden = true;
+  else card.animate(POP, { duration: 160, easing: 'ease-in', direction: 'reverse' }).finished.then(() => { if (!openPin) card.hidden = true; });
   openPin?.setAttribute('aria-expanded', 'false');
   openPin?.focus({ preventScroll: true });
   openPin = null;
