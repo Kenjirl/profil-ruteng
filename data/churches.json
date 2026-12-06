@@ -1,0 +1,318 @@
+[
+ {
+  "id": "katedral-lama",
+  "name": "Gereja Katedral Lama",
+  "place": "Watu",
+  "year": "dibangun 1929–1931",
+  "text": "Gereja tua berwarna putih dan merah ini dibangun pada masa misi, lama sebelum Ruteng menjadi keuskupan. Bangunannya menjadi penanda kota, dan kadang dijuluki \"Red Chapel\".",
+  "photos": [
+   {
+    "src": "img/katedral-lama/1",
+    "alt": "Gereja Katedral Lama dengan dua menara putih dan hiasan merah, tampak depan",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/katedral-lama/2",
+    "alt": "Katedral Lama dengan dua menara di depan pegunungan hijau",
+    "w": [
+     480
+    ]
+   },
+   {
+    "src": "img/katedral-lama/3",
+    "alt": "Menara Katedral Lama di antara pepohonan, di bawah langit biru",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/katedral-lama/4",
+    "alt": "Sisi panjang gedung berwarna putih dan merah dengan gunung di belakangnya",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/katedral-lama/5",
+    "alt": "Fasad Katedral Lama dengan dua menara dan atap merah",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/katedral-lama/6",
+    "alt": "Katedral Lama dari halaman depan, dua menara menjulang",
+    "w": [
+     480,
+     960
+    ]
+   }
+  ]
+ },
+ {
+  "id": "katedral-baru",
+  "name": "Gereja Katedral Baru",
+  "place": "Ruteng",
+  "year": "dibangun 1996",
+  "text": "Katedral Maria Diangkat ke Surga dan Santo Yosef berdiri sekitar 200 meter dari katedral lama. Di sinilah takhta Uskup Ruteng.",
+  "photos": [
+   {
+    "src": "img/katedral-baru/1",
+    "alt": "Katedral Baru yang putih di ujung jalan taman yang panjang",
+    "w": [
+     480,
+     960
+    ],
+    "credit": "Foto: All Star Production, dari internet"
+   },
+   {
+    "src": "img/katedral-baru/2",
+    "alt": "Bangunan Katedral Baru yang besar dengan atap merah",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/katedral-baru/3",
+    "alt": "Katedral Baru bermandi cahaya lampu di malam hari",
+    "w": [
+     480,
+     960
+    ],
+    "credit": "Foto: Kaka Ited, Humas & Dokumentasi DPP Katedral Ruteng"
+   },
+   {
+    "src": "img/katedral-baru/4",
+    "alt": "Fasad putih Katedral Baru diapit pohon cemara",
+    "w": [
+     480,
+     960,
+     1600
+    ]
+   },
+   {
+    "src": "img/katedral-baru/5",
+    "alt": "Taman bunga dan tangga menuju Katedral Baru",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/katedral-baru",
+    "alt": "Katedral Baru Ruteng dari kejauhan",
+    "credit": "Foto: Nuel Nababan, ",
+    "w": [
+     480,
+     960,
+     1600
+    ],
+    "link": "CC BY-SA 3.0",
+    "link_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ]
+ },
+ {
+  "id": "cewonikit",
+  "name": "Gereja St. Vitalis Cewonikit",
+  "place": "Cewonikit",
+  "year": null,
+  "text": "Gereja putih dengan menara-menara berkubah ini berdiri di atas tanah ulayat kampung Pau. Pembangunannya memakan waktu sekitar sembilan tahun dengan biaya hampir Rp 7 miliar. Peresmiannya dijadwalkan pada 19 Juli 2015 oleh Uskup Ruteng, Mgr. Hubert Leteng, diiringi ritual adat Manggarai.",
+  "photos": [
+   {
+    "src": "img/cewonikit/1",
+    "alt": "Gereja St. Vitalis Cewonikit yang putih dengan menara berkubah",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/cewonikit/2",
+    "alt": "Tampak depan gereja Cewonikit di bawah langit biru",
+    "w": [
+     300
+    ]
+   },
+   {
+    "src": "img/cewonikit/3",
+    "alt": "Gereja Cewonikit dari samping, di bawah awan putih",
+    "w": [
+     480,
+     960
+    ],
+    "credit": "Foto: Leonardus Nyoman, ",
+    "link": "floresexotictours",
+    "link_url": "https://floresexotictours.blogspot.com/"
+   },
+   {
+    "src": "img/cewonikit/4",
+    "alt": "Menara-menara berkubah gereja Cewonikit",
+    "w": [
+     259
+    ]
+   },
+   {
+    "src": "img/cewonikit/5",
+    "alt": "Gereja Cewonikit dengan langit biru cerah",
+    "w": [
+     480,
+     960
+    ],
+    "credit": "Foto: Leonardus Nyoman, ",
+    "link": "floresexotictours",
+    "link_url": "https://floresexotictours.blogspot.com/"
+   }
+  ]
+ },
+ {
+  "id": "st-mikael",
+  "name": "Gereja St. Mikhael Kumba",
+  "place": "Kumba",
+  "year": "paroki sejak 1962",
+  "text": "Paroki Santo Mikhael Kumba berdiri pada 1962 dan merayakan pesta intan 60 tahun pada 2022. Situs parokinya menyebutnya gereja pertama yang ditemui saat masuk Ruteng. Gerejanya bisa menampung sekitar 1.500 orang.",
+  "photos": [
+   {
+    "src": "img/st-mikael/1",
+    "alt": "Fasad gereja St. Mikhael Kumba berwarna hijau dan krem",
+    "w": [
+     275
+    ]
+   },
+   {
+    "src": "img/st-mikael/2",
+    "alt": "Pintu depan gereja St. Mikhael dengan jendela lengkung",
+    "w": [
+     275
+    ]
+   },
+   {
+    "src": "img/st-mikael/3",
+    "alt": "Bagian dalam gereja: atap kayu dan deretan bangku",
+    "w": [
+     275
+    ]
+   },
+   {
+    "src": "img/st-mikael/4",
+    "alt": "Gereja St. Mikhael di antara pepohonan dan pagar",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-mikael/5",
+    "alt": "Gereja St. Mikhael dengan taman di depannya",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-mikael/6",
+    "alt": "Tangga menuju pintu gereja St. Mikhael",
+    "w": [
+     480,
+     960
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kristus-raja",
+  "name": "Gereja Kristus Raja Mbaumuku",
+  "place": "Mbaumuku",
+  "year": null,
+  "text": "Gereja Paroki Kristus Raja berdiri di Mbaumuku, di Jalan Kasturi, dengan menara lonceng yang tinggi dan atap runcing. Wilayah parokinya berbatasan dengan Paroki Karot di sebelah utara. Pada November 2026 paroki ini merayakan ulang tahunnya yang ke-36.",
+  "photos": [
+   {
+    "src": "img/kristus-raja/1",
+    "alt": "Menara lonceng tinggi di samping gereja Kristus Raja beratap runcing",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/kristus-raja/2",
+    "alt": "Gereja Kristus Raja dengan pohon cemara dan menara lonceng",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/kristus-raja/3",
+    "alt": "Menara lonceng Kristus Raja dari kejauhan, dengan gunung di belakang",
+    "w": [
+     480,
+     960
+    ]
+   }
+  ]
+ },
+ {
+  "id": "st-fransiskus-asisi",
+  "name": "Gereja St. Fransiskus Asisi Karot",
+  "place": "Karot",
+  "year": "paroki sejak 1968",
+  "text": "Karot menjadi paroki pada 8 Desember 1968. Setahun kemudian parokinya diserahkan kepada para Fransiskan, dan karena peristiwa itu terjadi pada bulan Oktober, Santo Fransiskus Asisi, yang pestanya jatuh pada 4 Oktober, dipilih menjadi pelindung. Umat membangun gereja kayu beratap seng secara gotong royong pada 1971, lalu memperluasnya dengan dinding tembok pada 1984. Gedung yang sekarang mulai dibangun pada 2007, di sebelah barat gereja lama, dan menghadap utara–selatan supaya cahaya matahari masuk. Bukit ziarah Golo Curu ada di kampung yang sama.",
+  "photos": [
+   {
+    "src": "img/st-fransiskus-asisi/1",
+    "alt": "Gereja St. Fransiskus Asisi Karot yang tinggi dengan dua menara",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-fransiskus-asisi/2",
+    "alt": "Fasad krem gereja Karot dengan bingkai gelap",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-fransiskus-asisi/3",
+    "alt": "Gereja Karot dari sudut bawah",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-fransiskus-asisi/4",
+    "alt": "Gereja Karot dari samping",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-fransiskus-asisi/5",
+    "alt": "Tampak depan gereja Karot dengan tangga batu",
+    "w": [
+     480,
+     960
+    ]
+   },
+   {
+    "src": "img/st-fransiskus-asisi/6",
+    "alt": "Menara gereja Karot, foto tegak",
+    "w": [
+     480
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruteng · Kota dingin di kaki gunung</title>
+<meta name="description" content="Profil Ruteng, ibu kota Kabupaten Manggarai di Flores: kota kecil yang dingin, kopi Manggarai, kain songke, tarian caci dan Kota Seribu Gereja.">
+<meta name="color-scheme" content="light dark">
+<script>
+  // Theme before first paint: the visitor's saved choice, else the system setting. js/theme.js handles the button.
+  document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Ruteng · Kota dingin di kaki gunung">
+<meta property="og:description" content="Kota kecil yang dingin di bawah kaki gunung, namun hangat karena hati penduduknya. Kopi, songke, caci dan Kota Seribu Gereja.">
+<meta property="og:image" content="https://kenjirl.github.io/profil-ruteng/img/og-ruteng.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231F20" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/ruteng-mist-after-rain-960.webp" imagesrcset="img/ruteng-mist-after-rain-480.webp 480w, img/ruteng-mist-after-rain-960.webp 960w, img/ruteng-mist-after-rain-1600.webp 1600w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="css/base.css">
+<script src="https://kit.fontawesome.com/5b8fa639bb.js" crossorigin="anonymous" defer></script>
+<script type="module" src="js/songke.js"></script>
+<script type="module" src="js/stripes.js"></script>
+<script type="module" src="js/motif-gallery.js"></script>
+<script type="module" src="js/loom.js"></script>
+<script type="module" src="js/caci.js"></script>
+<script type="module" src="js/churches.js"></script>
+<script type="module" src="js/population.js"></script>
+<script type="module" src="js/map.js"></script>
+<script type="module" src="js/weather.js"></script>
+<script type="module" src="js/cup.js"></script>
+<script type="module" src="js/sources.js"></script>
+<script type="module" src="js/nav.js"></script>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/reveal.js"></script>
+</head>
+<body>
+<div class="stripe stripe-left" aria-hidden="true"></div>
+<div class="stripe stripe-right" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a class="brand" href="#top"><span class="brand-mark" data-motif="ntala" data-bg="none"></span>Ruteng</a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" hidden><i class="fa-solid fa-bars" aria-hidden="true"></i><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Menu</span></button>
+  <nav id="site-nav" aria-label="Bagian halaman">
+    <ul>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#penduduk">Penduduk</a></li>
+      <li><a href="#peta">Peta</a></li>
+      <li><a href="#gereja">Gereja</a></li>
+      <li><a href="#songke">Songke</a></li>
+      <li><a href="#caci">Caci</a></li>
+      <li><a href="#kopi">Kopi</a></li>
+      <li><a href="#sekitar">Sekitar</a></li>
+    </ul>
+  </nav>
+  <p class="temp">Suhu harian 15–20 °C</p>
+  <button type="button" class="theme-toggle" aria-label="Mode gelap" aria-pressed="false" hidden><i class="fa-solid fa-moon" aria-hidden="true"></i><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+</header>
+
+<main>
+<div class="page">
+  <section id="top" class="hero" aria-labelledby="judul">
+    <div class="hero-text">
+      <p class="eyebrow">Langke Rembong, Manggarai, NTT (Flores)</p>
+      <h1 id="judul">Ruteng</h1>
+      <blockquote class="tagline"><p>Kota kecil yang dingin di bawah kaki gunung, namun hangat karena hati penduduknya.</p></blockquote>
+      <p class="actions">
+        <a class="btn btn-solid" href="#profil">Kenali Ruteng</a>
+        <a class="btn" href="#peta">Lihat peta</a>
+      </p>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/ruteng-mist-after-rain.jpg" srcset="img/ruteng-mist-after-rain-480.webp 480w, img/ruteng-mist-after-rain-960.webp 960w, img/ruteng-mist-after-rain-1600.webp 1600w" sizes="(min-width: 960px) 50vw, 100vw" width="1600" height="1200" fetchpriority="high" alt="Atap-atap rumah Ruteng diselimuti kabut tipis setelah hujan, dengan bukit hijau di belakang">
+      <figcaption>Kabut setelah hujan di Ruteng. Foto: Nuel Nababan, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+    </figure>
+  </section>
+
+  <section id="profil" aria-labelledby="profil-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">01 · Profil singkat</p>
+        <h2 id="profil-h">Kota di kaki gunung, di atas awan pagi</h2>
+      </hgroup>
+      <div class="lead">
+        <p>Ruteng adalah Kecamatan Langke Rembong, ibu kota Kabupaten Manggarai di Pulau Flores, Nusa Tenggara Timur. Kota ini berada di ketinggian sekitar 1.100–1.200 meter, tepat di bawah Gunung Ranaka, jadi pagi di sini dingin dan sering berkabut.</p>
+        <p>Pada musim kemarau (Juni–Agustus) malam bisa turun ke 9–13 °C. Orang datang lewat Bandara Frans Sales Lega, lalu disambut kopi panas dan kain songke.</p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>di atas permukaan laut</dt><dd>1.100–1.200 m</dd></div>
+      <div><dt>suhu harian</dt><dd>15–20 °C</dd></div>
+      <div><dt>luas Langke Rembong</dt><dd>38,8 km²</dd></div>
+      <div><dt>kelurahan</dt><dd>20</dd></div>
+    </dl>
+    <figure>
+      <img src="img/profil-singkat.jpg" srcset="img/profil-singkat-480.webp 480w, img/profil-singkat-960.webp 960w" sizes="(min-width: 1200px) 1080px, 100vw" width="1280" height="720" loading="lazy" alt="Pemandangan kota Ruteng dengan perbukitan hijau di sekelilingnya">
+      <figcaption>Ruteng dari udara. Foto: All Star Production, dari internet</figcaption>
+    </figure>
+  </section>
+
+  <div class="sui" aria-hidden="true"></div>
+
+  <section id="penduduk" aria-labelledby="penduduk-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">02 · Penduduk</p>
+        <h2 id="penduduk-h">Sekitar 68 ribu orang di kota kecil</h2>
+      </hgroup>
+      <div class="lead">
+        <p>Penduduk asli Ruteng adalah orang Manggarai, yang berbahasa Manggarai. Ada juga pendatang dari daerah lain di NTT dan dari provinsi lain.</p>
+        <p>Sekitar 68 ribu orang tinggal di kota seluas 38,8 km², atau sekitar <data value="1750">1.750 orang per km²</data>. Jumlahnya hampir tidak berubah sejak 2010.</p>
+      </div>
+    </div>
+    <div class="people" hidden>
+      <div class="people-head">
+        <label for="year">Geser tahunnya</label>
+        <input type="range" id="year" min="0" max="4" step="1" value="4" list="year-marks">
+        <datalist id="year-marks">
+          <option value="0" label="2010"></option><option value="1" label="2020"></option><option value="2" label="2023"></option><option value="3" label="2024"></option><option value="4" label="2025"></option>
+        </datalist>
+        <output for="year" class="people-count" aria-live="polite"></output>
+      </div>
+      <div class="people-grid" aria-hidden="true"></div>
+      <p class="note">Satu orang = 1.000 jiwa.</p>
+    </div>
+
+    <div class="table-block">
+    <details class="table-wrap">
+      <summary>Lihat tabelnya<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+    <table class="data">
+      <caption>Jumlah penduduk Kecamatan Langke Rembong</caption>
+      <thead><tr><th scope="col">Tahun</th><th scope="col">Jiwa</th><th scope="col">Keterangan</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><time datetime="2010">2010</time></th><td><data value="66364">66.364</data></td><td>Sensus penduduk</td></tr>
+        <tr><th scope="row"><time datetime="2020">2020</time></th><td><data value="65626">65.626</data></td><td>Sensus penduduk</td></tr>
+        <tr><th scope="row"><time datetime="2023">2023</time></th><td><data value="67555">67.555</data></td><td>Perkiraan pertengahan tahun</td></tr>
+        <tr><th scope="row"><time datetime="2024">2024</time></th><td><data value="67813">67.813</data></td><td>Perkiraan pertengahan tahun</td></tr>
+        <tr><th scope="row"><time datetime="2025">2025</time></th><td>± <data value="68900">68.900</data></td><td>Perkiraan pertengahan tahun</td></tr>
+      </tbody>
+    </table>
+    </details>
+    <p class="note">Sumber: BPS, lewat Wikipedia.</p>
+    </div>
+  </section>
+
+  <div class="sui" aria-hidden="true"></div>
+
+  <section id="peta" aria-labelledby="peta-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">03 · Peta</p>
+        <h2 id="peta-h">Jalan-jalan di Ruteng</h2>
+      </hgroup>
+      <p class="lead">Mulai dari seluruh wilayah sekitar Ruteng, lalu perbesar untuk masuk ke kota. Ketuk penanda untuk melihat tempatnya, atau saring menurut jenisnya.</p>
+    </div>
+    <div class="map-filters" role="group" aria-label="Saring tempat" hidden></div>
+    <figure class="map">
+      <div class="map-art">
+        <div class="map-world">
+          <div class="map-layer map-green" aria-hidden="true"></div>
+          <div class="map-layer map-water" aria-hidden="true"></div>
+          <div class="map-layer map-roads" aria-hidden="true"></div>
+          <div class="map-town" aria-hidden="true">
+            <div class="map-layer map-green"></div>
+            <div class="map-layer map-water"></div>
+            <div class="map-layer map-roads"></div>
+          </div>
+          <div class="map-pins"></div>
+        </div>
+        <div class="map-zoom" role="group" aria-label="Zoom peta" hidden>
+          <button type="button" data-zoom="in" aria-label="Perbesar"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+          <button type="button" data-zoom="out" aria-label="Perkecil"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+          <button type="button" data-zoom="all">Seluruh wilayah</button>
+        </div>
+        <p class="map-hint" hidden>Tahan Ctrl (atau ⌘) sambil menggulir untuk zoom</p>
+      </div>
+      <div class="map-card" hidden>
+        <button type="button" class="map-card-close" aria-label="Tutup"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <img src="img/katedral-lama/1-480.webp" alt="" width="480" height="320" loading="lazy">
+        <p class="eyebrow map-card-cat"></p>
+        <h3 class="map-card-name">Tempat</h3>
+        <p class="map-card-text"></p>
+        <button type="button" class="btn map-card-church">Lihat gereja</button>
+      </div>
+      <figcaption>Peta: data © <a href="https://www.openstreetmap.org/copyright">kontributor OpenStreetMap</a> (ODbL), dibuat dengan <a href="https://terraink.app">Terraink</a>.</figcaption>
+    </figure>
+    <details class="places-list">
+      <summary>Daftar tempat di peta<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+      <ul class="places">
+        <li><b>Gereja Katedral Lama</b> (Gereja): Dibangun 1929–1931. Penanda kota yang putih dan merah.</li>
+        <li><b>Gereja Katedral Baru</b> (Gereja): Dibangun 1996, takhta Uskup Ruteng.</li>
+        <li><b>Gereja St. Vitalis Cewonikit</b> (Gereja): Gereja putih dengan menara berkubah.</li>
+        <li><b>Gereja St. Mikhael Kumba</b> (Gereja): Gereja di Kumba, di sisi timur kota.</li>
+        <li><b>Gereja Kristus Raja Mbaumuku</b> (Gereja): Gereja dengan menara lonceng yang tinggi.</li>
+        <li><b>Gereja St. Fransiskus Asisi Karot</b> (Gereja): Di Karot, di kaki bukit Golo Curu.</li>
+        <li><b>Golo Curu</b> (Alam): Bukit ziarah dengan Gua Maria dan pemandangan seluruh kota. Festival Golo Curu digelar setiap Oktober.</li>
+        <li><b>Kampung Ruteng Pu'u</b> (Budaya): Kampung adat di dalam kota, dengan mbaru gendang dan compang.</li>
+        <li><b>Pasar Puni</b> (Kopi &amp; kuliner): Pasar rakyat: sayur, kopi, dan kebutuhan sehari-hari.</li>
+        <li><b>Kopi Mane</b> (Kopi &amp; kuliner): Kedai kopi di pusat kota yang menyajikan kopi Flores.</li>
+        <li><b>Bandara Frans Sales Lega</b> (Kota): Bandara kecil di utara kota, pintu masuk Ruteng lewat udara.</li>
+        <li><b>Liang Bua</b> (Budaya): Gua kapur tempat <i>Homo floresiensis</i> ditemukan pada 2003. ± 14 km ke utara.</li>
+        <li><b>Lingko Cancar</b> (Budaya): Sawah berbentuk jaring laba-laba, dibagi menurut adat. ± 20 menit ke barat.</li>
+        <li><b>Gunung Ranaka</b> (Alam): Gunung berhutan hujan setinggi ± 2.400 m. Pendakian dimulai dari Ruteng.</li>
+        <li><b>Danau Ranamese</b> (Alam): Danau kawah yang sepi di Taman Wisata Alam Ruteng. ± 25–30 km ke timur.</li>
+        <li><b>Rumah adat Todo</b> (Budaya): Rumah adat <i>niang</i> beratap kerucut di kampung Todo.</li>
+      </ul>
+    </details>
+  </section>
+
+  <div class="sui" aria-hidden="true"></div>
+
+  <section id="gereja" aria-labelledby="gereja-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">04 · Kota Seribu Gereja</p>
+        <h2 id="gereja-h">Enam gereja, enam cerita</h2>
+      </hgroup>
+      <p class="lead">Sebagian besar warga Ruteng beragama Katolik, dan gereja ada di hampir setiap sudut kota. Karena itu Ruteng dijuluki Kota Seribu Gereja. Sejak tahun 1920-an para misionaris SVD membangun gereja, sekolah dan klinik di Manggarai.</p>
+    </div>
+    <div class="coverflow-controls" hidden>
+      <button type="button" class="round" data-step="-1" aria-label="Gereja sebelumnya"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+      <button type="button" class="round round-solid" data-step="1" aria-label="Gereja berikutnya"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+    </div>
+    <ul class="cards churches">
+      <li data-church="katedral-lama">
+        <article>
+          <img src="img/katedral-lama/1.jpg" srcset="img/katedral-lama/1-480.webp 480w, img/katedral-lama/1-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1279" height="720" loading="lazy" alt="Gereja Katedral Lama Ruteng, bangunan merah dan putih">
+          <h3><button type="button" class="church-open">Gereja Katedral Lama</button></h3>
+          <p class="meta">Watu · dibangun 1929–1931</p>
+          <p>Bangunan merah dan putih yang menjadi penanda kota, kadang disebut "Red Chapel".</p>
+        </article>
+      </li>
+      <li data-church="katedral-baru">
+        <article>
+          <img src="img/katedral-baru/1.jpg" srcset="img/katedral-baru/1-480.webp 480w, img/katedral-baru/1-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1280" height="720" loading="lazy" alt="Gereja Katedral Baru Ruteng tampak depan">
+          <h3><button type="button" class="church-open">Gereja Katedral Baru</button></h3>
+          <p class="meta">dibangun 1996</p>
+          <p>Berdiri sekitar 200 meter dari katedral lama, dan menjadi takhta Uskup Ruteng.</p>
+        </article>
+      </li>
+      <li data-church="cewonikit">
+        <article>
+          <img src="img/cewonikit/1.jpg" srcset="img/cewonikit/1-480.webp 480w, img/cewonikit/1-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1024" height="683" loading="lazy" alt="Gereja St. Vitalis Cewonikit">
+          <h3><button type="button" class="church-open">Gereja St. Vitalis Cewonikit</button></h3>
+          <p class="meta">Cewonikit</p>
+          <p>Dibangun sekitar sembilan tahun di atas tanah ulayat kampung Pau.</p>
+        </article>
+      </li>
+      <li data-church="st-mikael">
+        <article>
+          <img src="img/st-mikael/4.jpg" srcset="img/st-mikael/4-480.webp 480w, img/st-mikael/4-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1280" height="607" loading="lazy" alt="Gereja St. Mikhael Kumba">
+          <h3><button type="button" class="church-open">Gereja St. Mikhael Kumba</button></h3>
+          <p class="meta">Kumba · paroki sejak 1962</p>
+          <p>Gereja pertama yang ditemui saat masuk Ruteng.</p>
+        </article>
+      </li>
+      <li data-church="kristus-raja">
+        <article>
+          <img src="img/kristus-raja/1.jpg" srcset="img/kristus-raja/1-480.webp 480w, img/kristus-raja/1-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1280" height="607" loading="lazy" alt="Gereja Kristus Raja Mbaumuku">
+          <h3><button type="button" class="church-open">Gereja Kristus Raja Mbaumuku</button></h3>
+          <p class="meta">Mbaumuku</p>
+          <p>Menara lonceng tinggi di Jalan Kasturi, di selatan Paroki Karot.</p>
+        </article>
+      </li>
+      <li data-church="st-fransiskus-asisi">
+        <article>
+          <img src="img/st-fransiskus-asisi/1.jpg" srcset="img/st-fransiskus-asisi/1-480.webp 480w, img/st-fransiskus-asisi/1-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1280" height="607" loading="lazy" alt="Gereja St. Fransiskus Asisi Karot">
+          <h3><button type="button" class="church-open">Gereja St. Fransiskus Asisi Karot</button></h3>
+          <p class="meta">Karot · paroki sejak 1968</p>
+          <p>Paroki yang dilayani para Fransiskan, sekampung dengan bukit ziarah Golo Curu.</p>
+        </article>
+      </li>
+    </ul>
+  </section>
+</div>
+
+<section id="songke" class="band" aria-labelledby="songke-h">
+  <div class="sui" aria-hidden="true"></div>
+  <div class="band-inner">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">05 · Songke Manggarai</p>
+        <h2 id="songke-h">Kain yang menghangatkan malam</h2>
+      </hgroup>
+      <div class="lead">
+        <p>Songke ditenun tangan oleh perempuan Manggarai: motif berwarna cerah di atas dasar hitam. Kain ini dipakai saat <i>penti</i>, caci, pernikahan dan <i>belis</i>, dan disampirkan di bahu tamu yang dihormati.</p>
+        <p>Di malam yang dingin, songke juga menjadi selimut.</p>
+      </div>
+    </div>
+    <ul class="motifs">
+      <li><button type="button" class="motif-card" aria-label="Tenun motif Ntala"><span class="swatch" data-motif="ntala"></span><span class="motif-name"><i>Ntala</i></span><span class="motif-meaning">Bintang. Harapan dan doa baik, setinggi bintang.</span></button></li>
+      <li><button type="button" class="motif-card" aria-label="Tenun motif Ranggong"><span class="swatch" data-motif="ranggong"></span><span class="motif-name"><i>Ranggong</i></span><span class="motif-meaning">Laba-laba. Kejujuran dan kerja keras.</span></button></li>
+      <li><button type="button" class="motif-card" aria-label="Tenun motif Wela kaweng"><span class="swatch" data-motif="kaweng"></span><span class="motif-name"><i>Wela kaweng</i></span><span class="motif-meaning">Bunga kaweng. Ikatan manusia dengan alam.</span></button></li>
+      <li><button type="button" class="motif-card" aria-label="Tenun motif Wela runu"><span class="swatch" data-motif="runu"></span><span class="motif-name"><i>Wela runu</i></span><span class="motif-meaning">Bunga kecil. Kecil, tapi tetap sumber keindahan.</span></button></li>
+      <li><button type="button" class="motif-card" aria-label="Tenun motif Mata manuk"><span class="swatch" data-motif="mata"></span><span class="motif-name"><i>Mata manuk</i></span><span class="motif-meaning">Mata ayam. Tuhan melihat setiap perbuatan.</span></button></li>
+      <li><button type="button" class="motif-card" aria-label="Tenun motif Su'i (Ju'i)"><span class="swatch" data-motif="sui"></span><span class="motif-name"><i>Su'i</i> (<i>Ju'i</i>)</span><span class="motif-meaning">Garis tepi. Segala sesuatu ada akhirnya.</span></button></li>
+    </ul>
+    <div class="loom" hidden>
+      <h3>Tenun sendiri</h3>
+      <p>Pilih motif untuk menenun selembar songke kecil, lalu simpan sebagai gambar.</p>
+      <div class="loom-controls">
+        <div class="loom-motifs" role="group" aria-label="Tambah motif"></div>
+        <label class="loom-palette">Warna
+          <select>
+            <option value="asli">Asli</option>
+            <option value="senja">Senja</option>
+            <option value="malam">Malam</option>
+          </select>
+        </label>
+      </div>
+      <div class="loom-cloth" aria-live="polite">
+        <div class="sui-sm" aria-hidden="true"></div>
+        <div class="loom-strip" role="img" aria-label="Kain masih kosong"></div>
+        <div class="sui-sm" aria-hidden="true"></div>
+      </div>
+      <div class="loom-actions">
+        <button type="button" class="btn loom-undo">Hapus terakhir</button>
+        <button type="button" class="btn loom-clear">Ulang</button>
+        <button type="button" class="btn btn-solid loom-save">Simpan PNG</button>
+      </div>
+    </div>
+    <p class="note">Ketuk motif untuk melihatnya ditenun baris demi baris. Makna motif dari penelitian tentang songke dan ilustrasi @bukuakuid. Penyebutan bisa berbeda antar kampung.</p>
+  </div>
+  <div class="sui" aria-hidden="true"></div>
+</section>
+
+<div class="page">
+  <section id="caci" aria-labelledby="caci-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">06 · Tarian Caci</p>
+        <h2 id="caci-h">Perang tanpa dendam</h2>
+      </hgroup>
+      <p class="lead">Caci adalah tarian sekaligus adu cambuk antara dua laki-laki: satu menyerang dengan cambuk, satu menangkis dengan perisai, lalu bertukar peran. Caci dipentaskan terutama saat <i>penti</i>, syukuran panen, dan juga di pernikahan atau saat menyambut tamu.</p>
+    </div>
+    <figure class="gear-photo">
+      <div class="hotspots">
+        <img src="img/caci-dance.jpg" srcset="img/caci-dance-480.webp 480w, img/caci-dance-960.webp 960w, img/caci-dance-1600.webp 1600w" sizes="(min-width: 1200px) 1080px, 100vw" width="1920" height="1281" loading="lazy" alt="Dua penari caci beradu di pantai saat matahari terbenam. Yang melompat membawa perisai bundar dan cambuk; yang lain menangkis dengan busur rotan. Pemusik gong duduk di kanan">
+        <button type="button" class="spot" aria-controls="gear-panggal" hidden>1</button>
+        <button type="button" class="spot" aria-controls="gear-larik" hidden>2</button>
+        <button type="button" class="spot" aria-controls="gear-nggiling" hidden>3</button>
+        <button type="button" class="spot" aria-controls="gear-agang" hidden>4</button>
+        <button type="button" class="spot" aria-controls="gear-songke" hidden>5</button>
+      </div>
+      <figcaption>Tarian caci. Foto: Hendri Suhandi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    </figure>
+    <h3>Kenali perlengkapannya</h3>
+    <ol class="gear">
+      <li id="gear-panggal"><b><i>Panggal</i></b> Hiasan kepala berbentuk tanduk kerbau, dari kulit kerbau dan kain warna-warni. Kerbau dianggap hewan terkuat.</li>
+      <li id="gear-larik"><b><i>Larik</i></b> Cambuk dari kulit kerbau dengan pegangan anyaman rotan.</li>
+      <li id="gear-nggiling"><b><i>Nggiling</i></b> Perisai bundar dari kulit kerbau kering, dibingkai rotan.</li>
+      <li id="gear-agang"><b><i>Agang</i></b> Busur bambu dan rotan yang dipegang bersama perisai untuk menangkis.</li>
+      <li id="gear-songke"><b>Songke</b> Dililit di pinggang, di atas celana. Penari caci bertelanjang dada.</li>
+      <li><b>Giring-giring</b> Lonceng kecil di punggung bawah yang berbunyi setiap bergerak.</li>
+    </ol>
+    <div class="split rules-split">
+      <div>
+        <h3>Aturannya</h3>
+    <ol class="rules">
+      <li>Pukulan yang kena wajah atau kepala berarti kalah.</li>
+      <li>Tidak boleh menyerang di bawah pinggang.</li>
+      <li>Bekas luka adalah tanda kehormatan dan keberanian.</li>
+    </ol>
+        <p>Caci dibuka dan ditutup dengan <i>danding</i>, tarian dan nyanyian bersama. Semangatnya "perang tanpa dendam": setelah beradu keras, keduanya berpisah sebagai sahabat.</p>
+        <p>Nilai-nilainya: <i>naring</i> (pujian), <i>hiang</i> (hormat) dan <i>mengkes</i> (sukacita).</p>
+      </div>
+      <figure>
+        <img src="img/caci-warriors-ruteng.jpg" srcset="img/caci-warriors-ruteng-480.webp 480w, img/caci-warriors-ruteng-960.webp 960w" sizes="(min-width: 768px) 50vw, 100vw" width="1920" height="1440" loading="lazy" alt="Para penari caci di Ruteng berdiri berjajar, memakai panggal berwarna-warni dan kain songke di pinggang">
+        <figcaption>Penari caci di Ruteng. Foto: Rosino, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="sui" aria-hidden="true"></div>
+
+  <section id="kopi" aria-labelledby="kopi-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">07 · Pagi yang dingin</p>
+        <h2 id="kopi-h">Kopi, kompiang, rebok</h2>
+      </hgroup>
+      <p class="lead">Pagi yang dingin di Ruteng paling enak dilewati dengan berselimut songke, segelas kopi Manggarai dan sepotong kompiang.</p>
+    </div>
+    <div class="split">
+      <figure>
+        <img src="img/kopi-traditional-processing.jpg" srcset="img/kopi-traditional-processing-480.webp 480w, img/kopi-traditional-processing-960.webp 960w" sizes="(min-width: 768px) 40vw, 100vw" width="1920" height="2891" loading="lazy" alt="Biji kopi dijemur dan diolah secara tradisional di Wae Rebo">
+        <figcaption>Pengolahan kopi tradisional di Wae Rebo. Foto: Josep M. Gracia, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+      </figure>
+      <div>
+        <button type="button" class="cup" aria-label="Tuang kopi lagi"></button>
+        <h3>Kopi Manggarai</h3>
+        <p>Kopi Arabika Flores Manggarai punya Indikasi Geografis di Indonesia dan diakui Uni Eropa. Ditanam di ketinggian 900–1.500 meter, rasanya karamel dan buah dengan asam segar seperti lemon.</p>
+        <p>Kopi Juria adalah varietas tertua di Manggarai. Tahun 1937 kebun kopi Colol sudah menang lomba kebun kopi. Di rumah orang Manggarai, tamu selalu disuguhi kopi.</p>
+        <ul class="cards food">
+          <li>
+            <article>
+              <h3>Kompiang</h3>
+              <p>Roti bundar bertabur wijen yang dicelup ke kopi panas. Di Ruteng tercatat sejak sekitar 1983 dari Toko Tarsan.</p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Rebok</h3>
+              <p>Tepung jagung atau beras yang disangrai dengan kelapa dan gula. Tahan lama, jadi bekal di masa sulit, dan tanda kasih ibu untuk anak yang merantau.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="sui" aria-hidden="true"></div>
+
+  <section id="sekitar" aria-labelledby="sekitar-h">
+    <div class="intro">
+      <hgroup>
+        <p class="eyebrow">08 · Sekitar Ruteng</p>
+        <h2 id="sekitar-h">Sedikit lebih jauh</h2>
+      </hgroup>
+    </div>
+    <ul class="cards nearby">
+      <li>
+        <article>
+          <img src="img/liang-bua-cave.jpg" srcset="img/liang-bua-cave-480.webp 480w, img/liang-bua-cave-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1920" height="1277" loading="lazy" alt="Mulut gua kapur Liang Bua yang lebar dan gelap">
+          <h3>Liang Bua</h3>
+          <p class="meta">± 14 km ke utara</p>
+          <p>Gua kapur tempat <i>Homo floresiensis</i> ditemukan pada 2003.</p>
+        </article>
+      </li>
+      <li>
+        <article>
+          <img src="img/danau-ranamese.jpg" srcset="img/danau-ranamese-480.webp 480w, img/danau-ranamese-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1920" height="1280" loading="lazy" alt="Danau Ranamese yang tenang di pagi hari, dikelilingi hutan">
+          <h3>Danau Ranamese</h3>
+          <p class="meta">± 25–30 km ke timur</p>
+          <p>Danau kawah yang sepi di Taman Wisata Alam Ruteng.</p>
+        </article>
+      </li>
+      <li>
+        <article>
+          <img src="img/niang-todo.jpg" srcset="img/niang-todo-480.webp 480w, img/niang-todo-960.webp 960w" sizes="(min-width: 768px) 33vw, 100vw" width="1920" height="1278" loading="lazy" alt="Rumah adat Niang Todo beratap kerucut tinggi">
+          <h3>Rumah adat Todo</h3>
+          <p>Rumah adat <i>niang</i> beratap kerucut di kampung Todo.</p>
+        </article>
+      </li>
+      <li>
+        <article>
+          <h3>Lingko Cancar</h3>
+          <p class="meta">± 20 menit ke barat</p>
+          <p>Sawah berbentuk jaring laba-laba, dibagi menurut adat.</p>
+        </article>
+      </li>
+      <li>
+        <article>
+          <h3>Gunung Ranaka</h3>
+          <p class="meta">di atas kota</p>
+          <p>Gunung berhutan hujan setinggi ± 2.400 m. Pendakian dimulai dari Ruteng.</p>
+        </article>
+      </li>
+    </ul>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="band">
+    <div class="sui" aria-hidden="true"></div>
+    <div class="band-inner footer-about">
+      <section aria-labelledby="penulis-h" class="author">
+        <img src="img/profil-penulis.jpg" srcset="img/profil-penulis-380.webp 380w" sizes="96px" width="380" height="380" loading="lazy" alt="Foto Benedict K Lehot">
+        <div>
+          <h2 id="penulis-h">Tentang penulis</h2>
+          <p>Benedict K Lehot, anak Ruteng.</p>
+          <ul class="links">
+            <!-- TODO: tautan email -->
+            <li><a href="https://www.instagram.com/kenjirl_/"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</a></li>
+            <li><a href="https://github.com/kenjirl"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>
+          </ul>
+        </div>
+      </section>
+      <section aria-labelledby="dulu-h">
+        <h2 id="dulu-h">Dulu &amp; sekarang</h2>
+        <p>Situs ini proyek pribadi, bukan situs resmi Kota Ruteng atau Pemerintah Kabupaten Manggarai.</p>
+        <p>Halaman ini adalah versi baru dari tugas akhir kelas Dicoding <cite>Belajar Dasar Pemrograman Web</cite>. <a href="https://kenjirl.github.io/halaman-profil-Ruteng/">Lihat versi lama</a>.</p>
+      </section>
+    </div>
+    <div class="sui" aria-hidden="true"></div>
+  </div>
+  <div class="page">
+    <section aria-labelledby="kredit-h">
+      <h2 id="kredit-h">Sumber &amp; kredit foto</h2>
+      <p>Setiap angka dan cerita di halaman ini punya sumber.</p>
+      <details class="sources">
+        <summary>Daftar sumber<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <div class="source-groups">
+          <div>
+          <h3>Kota, penduduk, iklim</h3>
+          <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Ruteng">Wikipedia: Ruteng</a></li>
+            <li><a href="https://manggaraikab.bps.go.id/en/publication/2020/09/28/a3973d9bc8959e106334fd06/langke-rembong-subdistrict-in-figures-2020.html">BPS: Kecamatan Langke Rembong Dalam Angka 2020</a></li>
+            <li><a href="https://www.citypopulation.de/en/indonesia/nusatenggaratimur/admin/manggarai/5313110__langke_rembong">Citypopulation: Langke Rembong</a></li>
+            <li><a href="https://mongabay.co.id/2019/06/28/cuaca-dingin-melanda-ntt-apa-penyebabnya/">Mongabay: Cuaca dingin melanda NTT (2019)</a></li>
+            <li><a href="https://rri.co.id/kupang/berita-lain/2489242/bmkg-jelaskan-udara-dingin-ntt-fenomena-musiman-yang-normal-terjadi">RRI: BMKG jelaskan udara dingin NTT</a></li>
+          </ul>
+          </div>
+          <div>
+          <h3>Kopi, kompiang, rebok</h3>
+          <ul>
+            <li><a href="https://koro.id/map/id/wilayah/kopi-arabika-flores-manggarai/">Koro: Kopi Arabika Flores Manggarai</a></li>
+            <li><a href="https://www.eeas.europa.eu/flores_coffee_en">Uni Eropa (EEAS): Flores coffee</a></li>
+            <li><a href="https://www.kompas.id/baca/english/2018/05/30/juria-champion-among-coffee-variants">Kompas: Juria, champion among coffee variants</a></li>
+            <li><a href="https://kc.umn.ac.id/id/eprint/34401/2/BAB_I.pdf">Skripsi UMN, Bab I (kopi untuk tamu)</a></li>
+            <li><a href="https://tirto.id/kopi-kompiang-dan-rebok-trio-oleh-oleh-khas-manggarai-gD12">Tirto: Kopi, kompiang dan rebok</a></li>
+            <li><a href="https://floresku.com/read/kompiang-roti-khas-manggarai-yang-sangat-cocok-jadi-teman-minum-kopi-1">Floresku: Kompiang, teman minum kopi</a></li>
+            <li><a href="https://www.detik.com/bali/kuliner/d-8762125/rebok-camilan-tradisional-manggarai-yang-jadi-penyelamat-saat-paceklik">Detik: Rebok, penyelamat saat paceklik</a></li>
+            <li><a href="https://bpolbf.kemenpar.go.id/boplbf/news/jelajah-gastronomi-ntt-rebok-warisan-kuliner-budaya-manggarai-raya">BPOLBF: Jelajah gastronomi NTT, rebok</a></li>
+          </ul>
+          </div>
+          <div>
+          <h3>Songke</h3>
+          <ul>
+            <li><a href="https://www.instagram.com/p/DNw_mZc3mmN/">@bukuakuid: motif songke dan maknanya</a></li>
+            <li><a href="https://id.wikibooks.org/wiki/Wastra_Indonesia/Kain_Tenun_Songke_Manggarai">Wikibooks: Kain Tenun Songke Manggarai</a></li>
+            <li><a href="https://zenodo.org/records/7192456">Zenodo: Makna filosofi motif songke</a></li>
+            <li><a href="https://www.jurnalflores.co.id/news/pr-7765546289/arti-motif-songke-manggarai-flores-ntt">Jurnal Flores: Arti motif songke Manggarai</a></li>
+            <li><a href="https://setkab.go.id/hari-kedua-ktt-ke-42-asean-para-pemimpin-kenakan-tenun-songke-manggarai/">Setkab: Pemimpin ASEAN kenakan tenun songke (2023)</a></li>
+          </ul>
+          <p>Penggunaan songke sebagai selimut di malam dingin: pengetahuan penulis sendiri.</p>
+          </div>
+          <div>
+          <h3>Tarian caci</h3>
+          <ul>
+            <li><a href="https://tourisminfo.nttprov.go.id/2024/12/03/asal-usul-dan-sejarah-tarian-caci-yang-berasal-dari-manggarai-flores-nusa-tenggara-timur/">NTT Tourism Info: Asal usul tarian caci</a></li>
+            <li><a href="https://kumparan.com/jejaksejarah/sejarah-dan-properti-tari-caci-warisan-budaya-manggarai-26u9OdlAQ3h">Kumparan: Sejarah dan properti tari caci</a></li>
+            <li><a href="https://renjanatuju.wordpress.com/2012/12/19/caci-perang-tanpa-dendam/">Renjana Tuju: Caci, perang tanpa dendam</a></li>
+            <li><a href="https://www.indonesia.travel/us-en/travel-ideas/culture/tari-caci-the-warrior-dance-of-flores">Indonesia.travel: Tari Caci</a></li>
+          </ul>
+          </div>
+          <div>
+          <h3>Gereja dan tempat</h3>
+          <ul>
+            <li><a href="https://www.wikipedia.org/wiki/Bishop_of_Ruteng">Wikipedia: Keuskupan Ruteng</a></li>
+            <li><a href="https://gcatholic.org/churches/asia/3536">GCatholic: Katedral Ruteng</a></li>
+            <li><a href="https://journal.unnes.ac.id/nju/paramita/article/view/16716">Paramita: Misi dan pembangunan di Manggarai 1920–1960-an</a></li>
+            <li><a href="https://floresa.co/pilihan-editor/13355/2015/07/18/ritual-adat-manggarai-warnai-acara-peresmian-gereja-paroki-cewonikit">Floresa: Peresmian Gereja Paroki Cewonikit (2015)</a></li>
+            <li><a href="https://www.parokikumba.org/sejarah/">Paroki St. Mikhael Kumba: Sejarah</a></li>
+            <li><a href="https://parokikristusraja.org/">Paroki Kristus Raja Mbaumuku</a></li>
+            <li><a href="https://www.parokistfransiskusassisigolotutungkarot.or.id/public/img/informasi/pdf/1707805550_cc97c27051e3d94cbc8e.pdf">Paroki Karot: Gereja Baru di Usia Emas (PDF)</a></li>
+            <li><a href="https://www.dewimagazine.com/travel-guide/ruteng-kota-transit-di-manggarai-yang-teduh">Dewi Magazine: Ruteng, kota transit yang teduh</a></li>
+            <li><a href="https://jurnal.harianregional.com/destinasipar/id-61844">Jurnal Destinasi Pariwisata: Gua Maria Golo Curu</a></li>
+            <li><a href="https://en.wikivoyage.org/wiki/Ruteng">Wikivoyage: Ruteng</a></li>
+            <li><a href="https://www.lonelyplanet.com/points-of-interest/liang-bua/1571029">Lonely Planet: Liang Bua</a></li>
+            <li><a href="https://mongabay.co.id/2021/03/21/danau-rana-mese-hening-dalam-dekapan-dua-gunung-berapi/">Mongabay: Danau Rana Mese</a></li>
+          </ul>
+          </div>
+          <div>
+          <h3>Kredit foto &amp; peta</h3>
+          <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:After_Rain_-_panoramio_(1).jpg">Kabut setelah hujan</a>: Nuel Nababan, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Caci_Dance.jpg">Tarian caci</a>: Hendri Suhandi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Caci_warriors_Ruteng.jpg">Penari caci di Ruteng</a>: Rosino, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Cathedral_Ruteng_-_panoramio.jpg">Katedral Baru</a>: Nuel Nababan, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:WAE_-_Traditional_coffee_processing_in_Wae_Rebo,_Flores,_Indonesia,_2019.jpg">Pengolahan kopi di Wae Rebo</a>: Josep M. Gracia, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg">Liang Bua</a>: Rosino, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Aktifitas_pagi_di_Danau_Ranamese.jpg">Danau Ranamese</a>: Benny Agung Muljawan, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Niang_Todo_Rumah_Adat_Manggarai_Flores_NTT.jpg">Niang Todo</a>: Adyagustian, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li>Ruteng dari udara, Katedral Baru (foto pertama): All Star Production, dari internet</li>
+            <li>Gereja St. Vitalis Cewonikit (dua foto): Leonardus Nyoman, <a href="https://floresexotictours.blogspot.com/">floresexotictours</a></li>
+            <li>Katedral Baru pada malam hari: Kaka Ited, Humas &amp; Dokumentasi DPP Katedral Ruteng</li>
+          </ul>
+          <p>Foto berlisensi CC lewat Wikimedia Commons. Foto gereja lainnya dari situs versi lama. Peta: data © <a href="https://www.openstreetmap.org/copyright">kontributor OpenStreetMap</a> (ODbL), dibuat dengan <a href="https://terraink.app">Terraink</a>.</p>
+          </div>
+        </div>
+      </details>
+      <p class="copyright">Desain, kode dan tulisan © 2026 Benedict K Lehot. Kode motif songke ditulis oleh Benedict K Lehot; motif songke adalah warisan budaya Manggarai. Kode berlisensi <a href="https://opensource.org/license/mit">MIT</a>, tulisan berlisensi <a href="https://creativecommons.org/licenses/by/4.0/deed.id">CC BY 4.0</a>. Foto milik pemiliknya masing-masing (lihat kredit).</p>
+    </section>
+  </div>
+</footer>
+
+<dialog class="church-dialog" aria-labelledby="cd-name">
+  <div class="cd-photos">
+    <div class="cd-track" tabindex="0" aria-label="Foto gereja"></div>
+    <button type="button" class="round cd-prev" aria-label="Foto sebelumnya"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <button type="button" class="round cd-next" aria-label="Foto berikutnya"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+    <div class="cd-dots" aria-hidden="true"></div>
+    <button type="button" class="round cd-full" aria-pressed="false" aria-label="Foto layar penuh"><i class="fa-solid fa-expand" aria-hidden="true"></i><i class="fa-solid fa-compress" aria-hidden="true"></i></button>
+  </div>
+  <div class="cd-card">
+    <div class="sui-sm" aria-hidden="true"></div>
+    <div class="cd-body">
+      <h2 id="cd-name">Gereja</h2>
+      <p class="meta cd-meta"></p>
+      <p class="cd-text"></p>
+      <p class="cd-credit note"></p>
+      <div class="cd-actions">
+        <button type="button" class="btn" data-church-step="-1"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Sebelumnya</button>
+        <button type="button" class="btn" data-church-step="1">Berikutnya<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        <a class="btn" href="#peta">Lihat di peta</a>
+        <button type="button" class="btn btn-solid cd-close">Tutup</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<a class="to-top" href="#top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i>Ke atas</a>
+</body>
+</html>

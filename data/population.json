@@ -1,0 +1,10 @@
+{
+  "area_km2": 38.81,
+  "years": [
+    { "year": 2010, "people": 66364, "kind": "Sensus penduduk", "source": "BPS, lewat Wikipedia" },
+    { "year": 2020, "people": 65626, "kind": "Sensus penduduk", "source": "BPS, lewat Wikipedia" },
+    { "year": 2023, "people": 67555, "kind": "Perkiraan pertengahan tahun", "source": "BPS, lewat Wikipedia" },
+    { "year": 2024, "people": 67813, "kind": "Perkiraan pertengahan tahun", "source": "Wikipedia" },
+    { "year": 2025, "people": 68900, "approx": true, "kind": "Perkiraan pertengahan tahun", "source": "Wikipedia" }
+  ]
+}

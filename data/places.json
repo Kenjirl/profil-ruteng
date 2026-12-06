@@ -1,0 +1,28 @@
+{
+  "note": "Coordinates from OpenStreetMap (via the Terraink map, 2026-12-06). Church ids match data/churches.json. level \"region\" places show on the zoomed-out map; the rest are in town. Liang Bua, Cancar and Todo are the OSM village points; Ranamese is the lake's centre; Ranaka is the Poco Ranaka peak.",
+  "categories": {
+    "gereja": "Gereja",
+    "kuliner": "Kopi & kuliner",
+    "alam": "Alam",
+    "budaya": "Budaya",
+    "kota": "Kota"
+  },
+  "places": [
+    { "id": "katedral-lama", "cat": "gereja", "name": "Gereja Katedral Lama", "lat": -8.61539, "lon": 120.4632, "text": "Dibangun 1929–1931. Penanda kota yang putih dan merah.", "img": "img/katedral-lama/1-480.webp", "church": true },
+    { "id": "katedral-baru", "cat": "gereja", "name": "Gereja Katedral Baru", "lat": -8.61855, "lon": 120.46204, "text": "Dibangun 1996, takhta Uskup Ruteng.", "img": "img/katedral-baru/1-480.webp", "church": true },
+    { "id": "cewonikit", "cat": "gereja", "name": "Gereja St. Vitalis Cewonikit", "lat": -8.61356, "lon": 120.45484, "text": "Gereja putih dengan menara berkubah.", "img": "img/cewonikit/1-480.webp", "church": true },
+    { "id": "st-mikael", "cat": "gereja", "name": "Gereja St. Mikhael Kumba", "lat": -8.61072, "lon": 120.47641, "text": "Gereja di Kumba, di sisi timur kota.", "img": "img/st-mikael/4-480.webp", "church": true },
+    { "id": "kristus-raja", "cat": "gereja", "name": "Gereja Kristus Raja Mbaumuku", "lat": -8.60552, "lon": 120.46927, "text": "Gereja dengan menara lonceng yang tinggi.", "img": "img/kristus-raja/1-480.webp", "church": true },
+    { "id": "st-fransiskus-asisi", "cat": "gereja", "name": "Gereja St. Fransiskus Asisi Karot", "lat": -8.59445, "lon": 120.46824, "text": "Di Karot, di kaki bukit Golo Curu.", "img": "img/st-fransiskus-asisi/1-480.webp", "church": true },
+    { "id": "golo-curu", "cat": "alam", "name": "Golo Curu", "lat": -8.5894, "lon": 120.4709, "text": "Bukit ziarah dengan Gua Maria dan pemandangan seluruh kota. Festival Golo Curu digelar setiap Oktober." },
+    { "id": "ruteng-puu", "cat": "budaya", "name": "Kampung Ruteng Pu'u", "lat": -8.61216, "lon": 120.44601, "text": "Kampung adat di dalam kota, dengan mbaru gendang dan compang." },
+    { "id": "pasar-puni", "cat": "kuliner", "name": "Pasar Puni", "lat": -8.6168, "lon": 120.46063, "text": "Pasar rakyat: sayur, kopi, dan kebutuhan sehari-hari." },
+    { "id": "kopi-mane", "cat": "kuliner", "name": "Kopi Mane", "lat": -8.60987, "lon": 120.46672, "text": "Kedai kopi di pusat kota yang menyajikan kopi Flores." },
+    { "id": "bandara", "cat": "kota", "name": "Bandara Frans Sales Lega", "lat": -8.59649, "lon": 120.47833, "text": "Bandara kecil di utara kota, pintu masuk Ruteng lewat udara." },
+    { "id": "liang-bua", "level": "region", "cat": "budaya", "name": "Liang Bua", "lat": -8.54032, "lon": 120.4099, "text": "Gua kapur tempat Homo floresiensis ditemukan pada 2003. ± 14 km ke utara.", "img": "img/liang-bua-cave-480.webp" },
+    { "id": "lingko-cancar", "level": "region", "cat": "budaya", "name": "Lingko Cancar", "lat": -8.5887, "lon": 120.37891, "text": "Sawah berbentuk jaring laba-laba, dibagi menurut adat. ± 20 menit ke barat." },
+    { "id": "gunung-ranaka", "level": "region", "cat": "alam", "name": "Gunung Ranaka", "lat": -8.63665, "lon": 120.53096, "text": "Gunung berhutan hujan setinggi ± 2.400 m. Pendakian dimulai dari Ruteng." },
+    { "id": "danau-ranamese", "level": "region", "cat": "alam", "name": "Danau Ranamese", "lat": -8.63873, "lon": 120.56152, "text": "Danau kawah yang sepi di Taman Wisata Alam Ruteng. ± 25–30 km ke timur.", "img": "img/danau-ranamese-480.webp" },
+    { "id": "todo", "level": "region", "cat": "budaya", "name": "Rumah adat Todo", "lat": -8.73007, "lon": 120.35849, "text": "Rumah adat niang beratap kerucut di kampung Todo.", "img": "img/niang-todo-480.webp" }
+  ]
+}
